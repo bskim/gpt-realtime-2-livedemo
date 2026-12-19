@@ -2,15 +2,16 @@
 
 > 🌐 **Language**: **English** · [한국어](README.md)
 
-A reference implementation intended for demos and experiments. Not aimed at production quality.
+This Korean and English voice demo keeps routine questions in a speech-to-text → LLM → text-to-speech workflow and hands complex or ambiguous requests to GPT-Realtime-2. **The initial workflow is simulated. Order, delivery and refund lookups use mock data, not a live store. This is a demo, not a production system.**
 
-A hybrid customer-service architecture live demo: a conventional STT+LLM+TTS workflow stays as the primary path, and complex/ambiguous requests or long/complaint-toned calls are escalated to a GPT-Realtime-2 end-to-end session.
+### Two scenarios to compare
+
+- **S1 · Simple FAQ:** Ask “How long does delivery take?” The initial workflow handles the question.
+- **S2 · Complex request:** Change an order, update the shipping address and apply a coupon in one request. Watch when GPT-Realtime-2 takes over and which tools it calls.
 
 ---
 
 ## Quick Deployment
-
-The recommended flow is to deploy and run first, then read the architecture and scenario sections below.
 
 ### `azd up`
 
